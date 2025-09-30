@@ -235,7 +235,7 @@ export function useDraggable<T>(...args: any[]): UseDraggableReturn {
 
     if (swap) {
       const newList = [...unref(list)]
-      list.value = swapArrayElement(newList, oldIndex!, newIndex!)
+      list.value = swapArrayElement(newList, oldDraggableIndex!, newDraggableIndex!)
       return
     }
 
